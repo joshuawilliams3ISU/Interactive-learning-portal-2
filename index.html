@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RESP Interactive Learning Portal</title>
+<style>
+:root{
+  --bg:#0f172a;--panel:#172033;--panel2:#111827;--text:#f8fafc;--muted:#cbd5e1;
+  --accent:#38bdf8;--good:#22c55e;--warn:#f59e0b;--bad:#ef4444;--purple:#a78bfa;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at top,#1e293b,#0f172a 70%);color:var(--text)}
+.wrap{max-width:1280px;margin:0 auto;padding:28px}
+header{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:22px}
+h1{font-size:42px;margin:0;color:#e0f2fe;letter-spacing:-.5px}
+.subtitle{font-size:18px;color:var(--muted);margin-top:7px}
+.cred{background:rgba(23,32,51,.95);border:1px solid rgba(148,163,184,.28);border-radius:16px;padding:16px;min-width:310px;text-align:right}
+.cred strong{color:#7dd3fc}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:rgba(23,32,51,.96);border:1px solid rgba(148,163,184,.28);border-radius:20px;padding:22px;min-height:245px;box-shadow:0 10px 28px rgba(0,0,0,.25);display:flex;flex-direction:column;justify-content:space-between}
+.card h2{font-size:25px;margin:0 0 10px;color:#7dd3fc}
+.card p{font-size:16px;line-height:1.35;color:#e2e8f0}
+.badge{display:inline-block;background:#0f172a;border:1px solid rgba(148,163,184,.35);border-radius:999px;padding:5px 9px;font-size:12px;color:var(--muted);margin-bottom:10px}
+a.launch{display:block;text-align:center;text-decoration:none;color:white;font-weight:900;background:rgba(56,189,248,.18);border:1px solid var(--accent);padding:12px;border-radius:13px}
+a.launch:hover{background:rgba(56,189,248,.30)}
+.footer{margin-top:22px;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}header{display:block}.cred{text-align:left;margin-top:15px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>RESP Interactive Learning Portal</h1>
+    <div class="subtitle">Advanced ABG interpretation, pulmonary reflexes, shunt physiology, ventilator mechanics, and NBRC-style decision-making.</div>
+  </div>
+  <div class="cred">
+    <strong>Joshua Williams</strong><br>
+    BSRT, RRT-RCP, ACCS, NPS<br><br>
+    Respiratory Care Unit II<br>
+    Beyond the Basic Box
+  </div>
+</header>
+
+<div class="grid">
+  <div class="card">
+    <div>
+      <span class="badge">Module 1 · Working Lab</span>
+      <h2>CHF & J-Receptors</h2>
+      <p>Interactive pulmonary edema case. Students choose oxygen, CPAP, BiPAP, Lasix, and Nitro while watching RR, PaCO₂, PaO₂, fluid, and J-receptor activity change live.</p>
+    </div>
+    <a class="launch" href="modules/j-receptor.html">Launch Module</a>
+  </div>
+
+  <div class="card">
+    <div>
+      <span class="badge">Module 2 · Working Lab</span>
+      <h2>Shunt vs FiO₂</h2>
+      <p>Adjust FiO₂, PEEP, recruitment, and proning. Watch why true shunt responds poorly to oxygen alone and why recruitment changes the game.</p>
+    </div>
+    <a class="launch" href="modules/shunt.html">Launch Module</a>
+  </div>
+
+  <div class="card">
+    <div>
+      <span class="badge">Module 3 · Working Lab</span>
+      <h2>Driving Pressure & ARDS</h2>
+      <p>Change Pplat and PEEP. Calculate driving pressure live and see VILI warnings when the “baby lung” is overdistended.</p>
+    </div>
+    <a class="launch" href="modules/driving-pressure.html">Launch Module</a>
+  </div>
+
+  <div class="card">
+    <div>
+      <span class="badge">Module 4 · Working Lab</span>
+      <h2>ABG Escape Room</h2>
+      <p>Students must identify acid-base status, oxygenation, and the likely cause before the timer expires. Built for fast review and classroom competition.</p>
+    </div>
+    <a class="launch" href="modules/abg-escape.html">Launch Module</a>
+  </div>
+
+  <div class="card">
+    <div>
+      <span class="badge">Module 5 · Working Lab</span>
+      <h2>Ventilator Simulator</h2>
+      <p>Adjust rate, VT, PEEP, and FiO₂. Watch ABG trends and simple waveform cues update as students connect settings to physiology.</p>
+    </div>
+    <a class="launch" href="modules/vent-sim.html">Launch Module</a>
+  </div>
+
+  <div class="card">
+    <div>
+      <span class="badge">Module 6 · Working Lab</span>
+      <h2>NBRC Clinical Simulation</h2>
+      <p>Branching CHF case with decision scoring. Students assess, treat, reassess, and receive competent/unsafe/excellent feedback.</p>
+    </div>
+    <a class="launch" href="modules/nbrc-sim.html">Launch Module</a>
+  </div>
+</div>
+
+<div class="footer">GitHub Pages-ready. Upload this folder as a site and link the home page in PowerPoint or Canvas.</div>
+</div>
+</body>
+</html>
